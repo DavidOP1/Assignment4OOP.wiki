@@ -9,3 +9,7 @@ Video of the GUI:
 --
 This is the GUI of case 11:
 https://youtu.be/2PxvP6G69uw
+
+Sources:
+--
+Icon sources: https://www.freepik.com
